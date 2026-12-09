@@ -1,20 +1,20 @@
 {
-  "name": "arviz_base",
-  "package": "arviz-base",
-  "version": "1.0.0",
-  "title": "مكتبة arviz_base — مكتبة arviz_base للغة APL للغة APL",
-  "description": "مكتبة arviz_base للغة APL. كلمات عربية للغة APL تلف حزمة arviz_base.",
-  "entry": "arviz_base_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arviz-base"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arviz_base"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arviz_base"
+ "name": "arviz_base",
+ "package": "arviz-base",
+ "version": "1.0.0",
+ "title": "مكتبة arviz_base للغة APL",
+ "description": "مكتبة arviz_base للغة APL. كلمات عربية للغة APL تلف حزمة arviz_base.",
+ "entry": "arviz_base_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arviz-base"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arviz_base"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arviz_base"
 }
